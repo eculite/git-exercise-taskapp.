@@ -1,0 +1,19 @@
+# Git Workflow
+
+1. Initialize git repository:
+   git init
+
+2. Add remote repository:
+   git remote add origin <your_repo_link>
+
+3. Check repository status:
+   git status
+
+4. Add all changes:
+   git add .
+
+5. Commit changes:
+   git commit -m "Implemented email validation, welcome email, and user list feature"
+
+6. Push changes:
+   git push origin main
